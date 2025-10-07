@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Elite - Experiência Premium em Cuidados Masculinos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="scissors">
+                <i class="fas fa-cut"></i>
+            </div>
+            <p>Carregando...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-crown"></i>
+                    <h1>Barbearia Elite</h1>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#home" class="nav-link active">Início</a></li>
+                        <li><a href="#services" class="nav-link">Serviços</a></li>
+                        <li><a href="#gallery" class="nav-link">Galeria</a></li>
+                        <li><a href="#barbers" class="nav-link">Barbeiros</a></li>
+                        <li><a href="#booking" class="nav-link">Agendar</a></li>
+                        <li><a href="#contact" class="nav-link">Contato</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="mobile-menu" id="mobileMenu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <h2 class="hero-title">Estilo que <span class="highlight">Transforma</span></h2>
+                    <p class="hero-subtitle">Experiência premium em cuidados masculinos</p>
+                    <div class="hero-actions">
+                        <a href="#booking" class="btn btn-primary">Agendar Horário</a>
+                        <a href="#services" class="btn btn-secondary">Nossos Serviços</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="line"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Serviços Premium</h2>
+                <p>Descubra nossa gama exclusiva de serviços</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="haircut">
+                    <div class="service-icon">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Corte Premium</h3>
+                    <p>Corte personalizado com técnicas avançadas e produtos de alta qualidade</p>
+                    <div class="service-price">R$ 45,00</div>
+                    <div class="service-duration">40 min</div>
+                </div>
+                
+                <div class="service-card" data-service="beard">
+                    <div class="service-icon">
+                        <i class="fas fa-air-freshener"></i>
+                    </div>
+                    <h3>Tratamento de Barba</h3>
+                    <p>Modelagem, hidratação e cuidados especiais para sua barba</p>
+                    <div class="service-price">R$ 35,00</div>
+                    <div class="service-duration">30 min</div>
+                </div>
+                
+                <div class="service-card" data-service="combo">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Experiência Completa</h3>
+                    <p>Corte + Barba + Limpeza facial + Massagem relaxante</p>
+                    <div class="service-price">R$ 70,00</div>
+                    <div class="service-duration">1h 30min</div>
+                    <div class="service-badge">Popular</div>
+                </div>
+                
+                <div class="service-card" data-service="facial">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Limpeza Facial</h3>
+                    <p>Tratamento completo para revitalizar e limpar sua pele</p>
+                    <div class="service-price">R$ 50,00</div>
+                    <div class="service-duration">45 min</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossa Galeria</h2>
+                <p>Conheça nosso ambiente e trabalhos</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" alt="Interior da barbearia">
+                    <div class="gallery-overlay">
+                        <h3>Ambiente Premium</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Corte de cabelo">
+                    <div class="gallery-overlay">
+                        <h3>Cortes Precisos</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Cuidados com barba">
+                    <div class="gallery-overlay">
+                        <h3>Tratamento de Barba</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="Produtos premium">
+                    <div class="gallery-overlay">
+                        <h3>Produtos Exclusivos</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barbers Section -->
+    <section id="barbers" class="barbers section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Especialistas</h2>
+                <p>Conheça nossa equipe de profissionais</p>
+            </div>
+            <div class="barbers-grid">
+                <div class="barber-card">
+                    <div class="barber-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="Carlos Silva">
+                    </div>
+                    <div class="barber-info">
+                        <h3>Carlos Silva</h3>
+                        <p>Especialista em Cortes Clássicos</p>
+                        <div class="barber-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.8</span>
+                        </div>
+                        <div class="barber-skills">
+                            <span>Corte Social</span>
+                            <span>Barba</span>
+                            <span>Navalha</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="barber-card">
+                    <div class="barber-image">
+                        <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80" alt="Ricardo Santos">
+                    </div>
+                    <div class="barber-info">
+                        <h3>Ricardo Santos</h3>
+                        <p>Mestre em Estilos Modernos</p>
+                        <div class="barber-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                        <div class="barber-skills">
+                            <span>Degradê</span>
+                            <span>Colorização</span>
+                            <span>Estilo</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="barber-card">
+                    <div class="barber-image">
+                        <img src="https://images.unsplash.com/photo-1595152452543-e5fc28eb8c50?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="André Lima">
+                    </div>
+                    <div class="barber-info">
+                        <h3>André Lima</h3>
+                        <p>Especialista em Barba</p>
+                        <div class="barber-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                        <div class="barber-skills">
+                            <span>Barba</span>
+                            <span>Limpeza</span>
+                            <span>Hidratação</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Agende seu Horário</h2>
+                <p>Reserve sua experiência premium</p>
+            </div>
+            <div class="booking-content">
+                <div class="booking-steps">
+                    <div class="step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-text">Serviço</div>
+                    </div>
+                    <div class="step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-text">Barbeiro</div>
+                    </div>
+                    <div class="step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-text">Data & Hora</div>
+                    </div>
+                    <div class="step" data-step="4">
+                        <div class="step-number">4</div>
+                        <div class="step-text">Confirmar</div>
+                    </div>
+                </div>
+                
+                <form id="booking-form" class="booking-form">
+                    <!-- Step 1: Service Selection -->
+                    <div class="form-step active" data-step="1">
+                        <h3>Selecione o Serviço</h3>
+                        <div class="service-options">
+                            <div class="service-option" data-service="haircut">
+                                <div class="service-info">
+                                    <h4>Corte Premium</h4>
+                                    <p>R$ 45,00 • 40 min</p>
+                                </div>
+                                <div class="service-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="service-option" data-service="beard">
+                                <div class="service-info">
+                                    <h4>Tratamento de Barba</h4>
+                                    <p>R$ 35,00 • 30 min</p>
+                                </div>
+                                <div class="service-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="service-option" data-service="combo">
+                                <div class="service-info">
+                                    <h4>Experiência Completa</h4>
+                                    <p>R$ 70,00 • 1h 30min</p>
+                                </div>
+                                <div class="service-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="service-option" data-service="facial">
+                                <div class="service-info">
+                                    <h4>Limpeza Facial</h4>
+                                    <p>R$ 50,00 • 45 min</p>
+                                </div>
+                                <div class="service-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-navigation">
+                            <button type="button" class="btn btn-next" data-next="2">Próximo</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Barber Selection -->
+                    <div class="form-step" data-step="2">
+                        <h3>Escolha seu Barbeiro</h3>
+                        <div class="barber-options">
+                            <div class="barber-option" data-barber="carlos">
+                                <div class="barber-avatar">
+                                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=687&q=80" alt="Carlos">
+                                </div>
+                                <div class="barber-details">
+                                    <h4>Carlos Silva</h4>
+                                    <p>Especialista em Cortes Clássicos</p>
+                                    <div class="barber-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.8</span>
+                                    </div>
+                                </div>
+                                <div class="barber-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="barber-option" data-barber="ricardo">
+                                <div class="barber-avatar">
+                                    <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80" alt="Ricardo">
+                                </div>
+                                <div class="barber-details">
+                                    <h4>Ricardo Santos</h4>
+                                    <p>Mestre em Estilos Modernos</p>
+                                    <div class="barber-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>5.0</span>
+                                    </div>
+                                </div>
+                                <div class="barber-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="barber-option" data-barber="andre">
+                                <div class="barber-avatar">
+                                    <img src="https://images.unsplash.com/photo-1595152452543-e5fc28eb8c50?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80" alt="André">
+                                </div>
+                                <div class="barber-details">
+                                    <h4>André Lima</h4>
+                                    <p>Especialista em Barba</p>
+                                    <div class="barber-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.9</span>
+                                    </div>
+                                </div>
+                                <div class="barber-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="barber-option" data-barber="any">
+                                <div class="barber-avatar">
+                                    <i class="fas fa-random"></i>
+                                </div>
+                                <div class="barber-details">
+                                    <h4>Qualquer Barbeiro</h4>
+                                    <p>Primeiro horário disponível</p>
+                                </div>
+                                <div class="barber-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-navigation">
+                            <button type="button" class="btn btn-prev" data-prev="1">Voltar</button>
+                            <button type="button" class="btn btn-next" data-next="3">Próximo</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Date & Time -->
+                    <div class="form-step" data-step="3">
+                        <h3>Escolha Data e Horário</h3>
+                        <div class="datetime-selection">
+                            <div class="date-selection">
+                                <h4>Selecione a Data</h4>
+                                <div class="calendar">
+                                    <div class="calendar-header">
+                                        <button class="calendar-nav" id="prevMonth">
+                                            <i class="fas fa-chevron-left"></i>
+                                        </button>
+                                        <h5 id="currentMonth">Junho 2023</h5>
+                                        <button class="calendar-nav" id="nextMonth">
+                                            <i class="fas fa-chevron-right"></i>
+                                        </button>
+                                    </div>
+                                    <div class="calendar-grid" id="calendarGrid">
+                                        <!-- Calendar will be generated by JavaScript -->
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="time-selection">
+                                <h4>Selecione o Horário</h4>
+                                <div class="time-slots" id="timeSlots">
+                                    <!-- Time slots will be generated by JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-navigation">
+                            <button type="button" class="btn btn-prev" data-prev="2">Voltar</button>
+                            <button type="button" class="btn btn-next" data-next="4">Próximo</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4: Confirmation -->
+                    <div class="form-step" data-step="4">
+                        <h3>Confirme seu Agendamento</h3>
+                        <div class="booking-summary">
+                            <div class="summary-item">
+                                <span>Serviço:</span>
+                                <span id="summary-service">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Barbeiro:</span>
+                                <span id="summary-barber">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Data:</span>
+                                <span id="summary-date">-</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Horário:</span>
+                                <span id="summary-time">-</span>
+                            </div>
+                            <div class="summary-item total">
+                                <span>Total:</span>
+                                <span id="summary-total">R$ 0,00</span>
+                            </div>
+                        </div>
+                        <div class="customer-info">
+                            <h4>Seus Dados</h4>
+                            <div class="form-group">
+                                <label for="customer-name">Nome Completo</label>
+                                <input type="text" id="customer-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-phone">Telefone</label>
+                                <input type="tel" id="customer-phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-email">E-mail</label>
+                                <input type="email" id="customer-email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-notes">Observações (opcional)</label>
+                                <textarea id="customer-notes" rows="3"></textarea>
+                            </div>
+                        </div>
+                        <div class="form-navigation">
+                            <button type="button" class="btn btn-prev" data-prev="3">Voltar</button>
+                            <button type="submit" class="btn btn-primary">Confirmar Agendamento</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Entre em Contato</h2>
+                <p>Estamos aqui para ajudar</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Endereço</h3>
+                            <p>Av. Premium, 123 - Centro<br>São Paulo - SP, 01234-567</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Telefone</h3>
+                            <p>(11) 9999-9999</p>
+                            <p>(11) 8888-8888</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>E-mail</h3>
+                            <p>contato@barbeariaelite.com</p>
+                            <p>agendamento@barbeariaelite.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Horário de Funcionamento</h3>
+                            <p>Segunda a Sexta: 9h - 20h</p>
+                            <p>Sábado: 8h - 18h</p>
+                            <p>Domingo: Fechado</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <p>Mapa da Localização</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-crown"></i>
+                        <h2>Barbearia Elite</h2>
+                    </div>
+                    <p>Experiência premium em cuidados masculinos. Agende seu horário e transforme seu estilo.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#gallery">Galeria</a></li>
+                        <li><a href="#barbers">Barbeiros</a></li>
+                        <li><a href="#booking">Agendar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Serviços</h3>
+                    <ul>
+                        <li><a href="#">Corte Premium</a></li>
+                        <li><a href="#">Tratamento de Barba</a></li>
+                        <li><a href="#">Experiência Completa</a></li>
+                        <li><a href="#">Limpeza Facial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Inscreva-se para receber promoções exclusivas</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu e-mail" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Barbearia Elite. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Agendamento Confirmado!</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="success-animation">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="booking-details" id="modalDetails">
+                    <!-- Details will be filled by JavaScript -->
+                </div>
+                <p class="modal-message">Enviaremos um e-mail de confirmação em instantes.</p>
+                <button class="btn btn-primary" id="modalClose">Fechar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
