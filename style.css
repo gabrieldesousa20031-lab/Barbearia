@@ -280,6 +280,8 @@ header {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    width: 100%;
+    height: 100%;
 }
 
 .hero-title {
@@ -353,6 +355,21 @@ header {
         width: 100%;
         max-width: 280px;
         justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-actions .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
     }
 }
 
